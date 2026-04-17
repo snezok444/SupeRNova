@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подача заявки — SupeRNova</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header glass">
+    <div class="container header-flex">
+        <div class="logo">
+            <img src="logo.png" alt="SupeRNova" class="logo-img">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="nominations.html">Номинации</a>
+            <a href="jury.html">Жюри</a>
+            <a href="schedule.html">Расписание</a>
+            <a href="news.html">Новости</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="about.html">О фестивале</a>
+            <a href="apply.html" class="btn gold">Подать заявку</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <h1 class="section-title">Подача заявки</h1>
+
+    <div class="text-block glass" style="padding:18px; border-radius:18px;">
+        <p>Заполните форму ниже. После отправки с вами свяжется оргкомитет для подтверждения участия и уточнения деталей.</p>
+    </div>
+
+    <form class="form glass" style="padding:22px; border-radius:18px;">
+        <div class="form-row">
+            <label>ФИО / название коллектива</label>
+            <input type="text" required>
+        </div>
+        <div class="form-row">
+            <label>Страна / город</label>
+            <input type="text" required>
+        </div>
+        <div class="form-row">
+            <label>Возрастная категория</label>
+            <select required>
+                <option value="">Выберите...</option>
+                <option>Дети (до 12)</option>
+                <option>Юниоры (13–17)</option>
+                <option>Взрослые (18+)</option>
+            </select>
+        </div>
+        <div class="form-row">
+            <label>Номинация</label>
+            <select required>
+                <option value="">Выберите...</option>
+                <option>Театральное искусство</option>
+                <option>Хореография</option>
+                <option>Вокал</option>
+                <option>Инструментальное искусство</option>
+                <option>Видео / кинопроекты</option>
+                <option>Визуальное искусство</option>
+                <option>Коллективы</option>
+                <option>Спецноминации</option>
+            </select>
+        </div>
+        <div class="form-row">
+            <label>Контактный email</label>
+            <input type="email" required>
+        </div>
+        <div class="form-row">
+            <label>Контактный телефон</label>
+            <input type="tel">
+        </div>
+        <div class="form-row">
+            <label>Ссылка на видео / материалы</label>
+            <input type="url">
+        </div>
+        <div class="form-row">
+            <label>Дополнительная информация</label>
+            <textarea></textarea>
+        </div>
+        <button type="submit" class="btn gold">Отправить заявку</button>
+    </form>
+</main>
+
+<footer class="footer glass">
+    <div class="container">
+        © 2026 SupeRNova — Международный фестиваль‑форум
+    </div>
+</footer>
+
+</body>
+</html>
